@@ -1,0 +1,40 @@
+:root {
+
+    /* ===================================
+       Colors
+    =================================== */
+
+    --primary: #14B8A6;
+    --primary-hover: #0F766E;
+
+    --background: #0B0F14;
+    --surface: #131A22;
+    --card: #1A2330;
+
+    --text-primary: #FFFFFF;
+    --text-secondary: #CBD5E1;
+    --text-muted: #94A3B8;
+
+    --border: #2B3645;
+
+    /* ===================================
+       Layout
+    =================================== */
+
+    --container-width: 1400px;
+
+    /* ===================================
+       Border Radius
+    =================================== */
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 20px;
+
+    /* ===================================
+       Transition
+    =================================== */
+
+    --transition: all 0.3s ease;
+
+}

@@ -1,0 +1,51 @@
+/* ===================================
+   Product Card
+=================================== */
+
+.product-card {
+    background: var(--bg-card);
+
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    transition: var(--transition);
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+
+    border-color: var(--primary);
+}
+
+.product-card-image {
+    height: 280px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--bg-secondary);
+
+    border-bottom: 1px solid var(--border);
+
+    color: var(--text-muted);
+}
+
+.product-card-content {
+    padding: 1.5rem;
+}
+
+.product-card-content h3 {
+    margin-bottom: 1rem;
+}
+
+.product-card-link {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.product-card-link:hover {
+    color: var(--primary-hover);
+}

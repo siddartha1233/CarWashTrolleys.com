@@ -1,0 +1,16 @@
+.container{
+
+    width:min(
+        var(--container-width),
+        calc(100% - 40px)
+    );
+
+    margin-inline:auto;
+
+}
+
+.section{
+
+    padding:100px 0;
+
+}

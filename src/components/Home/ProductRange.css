@@ -1,0 +1,125 @@
+/* ===================================
+   Product Range
+=================================== */
+
+.product-range {
+    padding: 100px 0;
+}
+
+/* ===================================
+   Grid
+=================================== */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 4rem;
+}
+
+/* ===================================
+   Card
+=================================== */
+
+.product-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    overflow: hidden;
+    transition: var(--transition);
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+}
+
+/* ===================================
+   Image
+=================================== */
+
+.product-image {
+    height: 280px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--bg-secondary);
+
+    color: var(--text-muted);
+
+    border-bottom: 1px solid var(--border);
+}
+
+/* ===================================
+   Content
+=================================== */
+
+.product-content {
+    padding: 1.5rem;
+}
+
+.product-content h3 {
+    margin-bottom: 1rem;
+}
+
+.product-link {
+    color: var(--primary);
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.product-link:hover {
+    color: var(--primary-hover);
+}
+
+/* ===================================
+   Button
+=================================== */
+
+.product-footer {
+    margin-top: 3.5rem;
+    text-align: center;
+}
+
+.product-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 14px 32px;
+
+    background: var(--primary);
+    color: #fff;
+
+    border-radius: var(--radius-md);
+
+    font-weight: 600;
+
+    transition: var(--transition);
+}
+
+.product-button:hover {
+    background: var(--primary-hover);
+}
+
+/* ===================================
+   Responsive
+=================================== */
+
+@media (max-width: 992px) {
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

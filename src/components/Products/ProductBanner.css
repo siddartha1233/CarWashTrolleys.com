@@ -1,0 +1,33 @@
+/* ===================================
+   Product Banner
+=================================== */
+
+.product-banner {
+    min-height: 45vh;
+
+    display: flex;
+    align-items: center;
+
+    text-align: center;
+
+    background: var(--bg-primary);
+}
+
+.product-banner-content {
+    max-width: 800px;
+    margin: auto;
+}
+
+.product-banner-title {
+    margin: 1rem 0;
+
+    font-size: clamp(2.8rem, 5vw, 4.5rem);
+}
+
+.product-banner-description {
+    color: var(--text-secondary);
+
+    max-width: 650px;
+
+    margin: auto;
+}

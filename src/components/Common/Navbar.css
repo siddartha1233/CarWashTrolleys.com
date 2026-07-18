@@ -1,0 +1,201 @@
+/* ===================================
+   Navbar
+=================================== */
+
+.navbar{
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    z-index:1000;
+
+    transition:var(--transition);
+
+    background:transparent;
+}
+
+.navbar.scrolled{
+
+    background:rgba(11,15,20,.95);
+
+    backdrop-filter:blur(12px);
+
+    border-bottom:1px solid var(--border);
+
+    
+}
+
+.navbar-container{
+    height:80px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+/* ===================================
+   Logo
+=================================== */
+
+.navbar-logo{
+    color:var(--text-primary);
+    font-size:1.5rem;
+    font-weight:700;
+}
+
+/* ===================================
+   Navigation
+=================================== */
+
+.navbar-navigation{
+    display:flex;
+    align-items:center;
+    gap:2rem;
+}
+
+.navbar-navigation a{
+    color:var(--text-secondary);
+    transition:var(--transition);
+}
+
+.navbar-navigation a:hover{
+    color:var(--text-primary);
+}
+
+.navbar-navigation a.active{
+    color:var(--primary);
+}
+
+/* ===================================
+   Button
+=================================== */
+
+.navbar-button{
+
+    padding:12px 24px;
+
+    background:var(--primary);
+
+    color:#fff;
+
+    border-radius:var(--radius-md);
+
+    transition:var(--transition);
+
+}
+
+.navbar-button:hover{
+
+    background:var(--primary-hover);
+
+}
+
+/* ===================================
+   Mobile Toggle
+=================================== */
+
+.navbar-toggle{
+
+    display:none;
+
+    background:none;
+    color:var(--text-primary);
+
+}
+
+/* ===================================
+   Mobile Navigation
+=================================== */
+
+.navbar-mobile{
+
+    display:flex;
+    flex-direction:column;
+
+    position:absolute;
+    top:80px;
+    left:0;
+
+    width:100%;
+
+    background:var(--bg-secondary);
+
+    border-top:1px solid var(--border);
+
+    opacity:0;
+    visibility:hidden;
+
+    transform:translateY(-15px);
+
+    transition:
+        opacity .3s ease,
+        transform .3s ease,
+        visibility .3s ease;
+}
+
+.navbar-mobile.active{
+
+    opacity:1;
+    visibility:visible;
+
+    transform:translateY(0);
+
+}
+
+.navbar-mobile a{
+
+    padding:18px 20px;
+
+    color:var(--text-secondary);
+
+    border-bottom:1px solid var(--border);
+
+}
+
+.navbar-mobile a.active{
+
+    color:var(--primary);
+
+}
+
+.navbar-mobile-button{
+
+    background:var(--primary);
+
+    color:#fff !important;
+
+    text-align:center;
+
+}
+
+/* ===================================
+   Responsive
+=================================== */
+
+@media (max-width:992px){
+
+    .navbar-navigation,
+    .navbar-button{
+
+        display:none;
+
+    }
+
+    .navbar-toggle{
+
+        display:flex;
+        align-items:center;
+        justify-content:center;
+
+    }
+
+    .navbar-mobile.active{
+
+        display:flex;
+
+    }
+
+}
