@@ -1,6 +1,14 @@
+import GalleryHero from "../components/Gallery/GalleryHero";
+import GalleryGrid from "../components/Gallery/GalleryGrid";
+import CTA from "../components/Home/CTA";
+
 const Gallery = () => {
     return (
-        <h1>Gallery Page</h1>
+        <>
+            <GalleryHero />
+            <GalleryGrid />
+            <CTA />
+        </>
     );
 };
 

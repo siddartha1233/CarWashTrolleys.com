@@ -1,0 +1,39 @@
+/* ===================================
+   Contact Hero
+=================================== */
+
+.contact-hero {
+    padding: 120px 0;
+    background: var(--secondary);
+    text-align: center;
+}
+
+.contact-hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.contact-hero-content span {
+    display: inline-block;
+    margin-bottom: 16px;
+
+    color: var(--primary);
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.contact-hero-content h1 {
+    margin-bottom: 24px;
+
+    color: var(--heading);
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    line-height: 1.2;
+}
+
+.contact-hero-content p {
+    color: var(--text);
+    font-size: 1.1rem;
+    line-height: 1.8;
+}

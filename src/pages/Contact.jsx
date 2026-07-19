@@ -1,6 +1,12 @@
+import ContactHero from "../components/Contact/ContactHero";
+import ContactSection from "../components/Contact/ContactSection";
+
 const Contact = () => {
     return (
-        <h1>Contact Page</h1>
+        <>
+            <ContactHero />
+            <ContactSection />
+        </>
     );
 };
 
